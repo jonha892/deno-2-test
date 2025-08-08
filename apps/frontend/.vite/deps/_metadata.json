@@ -1,0 +1,31 @@
+{
+  "hash": "bbbcdbd7",
+  "configHash": "83b152d0",
+  "lockfileHash": "e3b0c442",
+  "browserHash": "dd28fe91",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../../../node_modules/.deno/react@18.3.1/node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "50b56e80",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../../../node_modules/.deno/react@18.3.1/node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "4cf171ce",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../../../node_modules/.deno/react-dom@18.3.1/node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "353a9846",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-JI3HE22C": {
+      "file": "chunk-JI3HE22C.js"
+    }
+  }
+}

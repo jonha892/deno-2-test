@@ -1,0 +1,8 @@
+# Deno
+.deno/
+
+# Vite/Build
+apps/web/dist/
+
+# Node compatibility cache for tools (materialisiert durch Deno)
+node_modules/
